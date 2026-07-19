@@ -1,0 +1,25 @@
+global:
+  scrape_interval:     5s # Set the scrape interval to every 5 seconds.
+  evaluation_interval: 5s # Evaluate rules every 5 seconds.
+
+scrape_configs:
+  - job_name: 'config-server'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: [ 'config-server:8090' ]
+  - job_name: 'eureka-server'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: [ 'eureka-server:9070' ]
+  - job_name: 'items'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: [ 'items-service:8080' ]
+  - job_name: 'api-gateway'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: [ 'api-gateway:8070' ]
+  - job_name: 'orders'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: [ 'orders-service:8085' ]
