@@ -10,12 +10,6 @@ The project demonstrates how modern enterprise backend applications are designed
 
 ---
 
-# Architecture
-
-![Microservices Architecture](architecture/ecommerce-microservices-architecture.png)
-
----
-
 # Features
 
 - Microservices-based Architecture
