@@ -1,0 +1,15 @@
+D:\ecommerce\items\src\main\java\com\shoppy\items\controller\AdminController.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\controller\ItemController.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\dto\ItemRequestDto.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\dto\ItemResponseDto.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\dto\ItemSearchResponseDto.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\dto\ItemsIdsListDto.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\dto\ItemsResponseBulk.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\entity\Item.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\exceptions\ApiResponse.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\exceptions\GlobalExceptionHandler.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\exceptions\ItemNotFoundException.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\ItemsApplication.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\repo\ItemRepository.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\service\impl\ItemServiceImpl.java
+D:\ecommerce\items\src\main\java\com\shoppy\items\service\ItemService.java

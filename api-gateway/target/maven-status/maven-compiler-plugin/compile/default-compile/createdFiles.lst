@@ -1,0 +1,8 @@
+com\shoppy\api_gateway\filters\FilterUtility.class
+com\shoppy\api_gateway\filters\RequestTraceFilter.class
+com\shoppy\api_gateway\filters\ResponseTraceFilter.class
+com\shoppy\api_gateway\security\JwtAuthenticationConverter.class
+com\shoppy\api_gateway\ApiGatewayApplication.class
+com\shoppy\api_gateway\security\JwtAuthenticationManager.class
+com\shoppy\api_gateway\controller\FallBackController.class
+com\shoppy\api_gateway\security\SecurityConfig.class

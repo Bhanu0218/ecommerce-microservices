@@ -1,0 +1,8 @@
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\ApiGatewayApplication.java
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\controller\FallBackController.java
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\filters\FilterUtility.java
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\filters\RequestTraceFilter.java
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\filters\ResponseTraceFilter.java
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\security\JwtAuthenticationConverter.java
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\security\JwtAuthenticationManager.java
+D:\ecommerce\api-gateway\src\main\java\com\shoppy\api_gateway\security\SecurityConfig.java
