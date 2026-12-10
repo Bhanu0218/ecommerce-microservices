@@ -1,8 +1,9 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5433/User_db
-    username: postgres
+    url: jdbc:mysql://localhost:3306/users_db
+    username: root
     password: bhanu0218
+    driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
     hibernate:
       ddl-auto: update
