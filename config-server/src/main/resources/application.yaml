@@ -8,12 +8,13 @@ spring:
         git:
           uri: "https://github.com/Bhanu0218/ecommerce-config.git"
           clone-on-start: true
+          default-label: main
 
 management:
   endpoints:
     web:
       exposure:
-        include: "*"
+        include: health
   endpoint:
     health:
       show-details: always
